@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <meta name="description" content="Contact Bryan's Cafe and find branch details loaded from XML.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/branches.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-logo" href="index.html" aria-label="Bryan's Cafe home page">
+          <img src="images/logo-bryans-cafe.svg" alt="Bryan's Cafe logo">
+          <span>Bryan's Caf&eacute;</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary">
+          <a class="site-nav__link" href="index.html">About</a>
+          <a class="site-nav__link" href="menu.html">Menu</a>
+          <a class="site-nav__link is-current" href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero--contact">
+        <div class="container hero__content">
+          <p class="eyebrow">Get in touch</p>
+          <h1>Send an enquiry or find the branch that suits your day.</h1>
+          <p class="hero__lede">Use the enquiry form for questions and browse branch details loaded directly from Bryan's Caf&eacute; XML data.</p>
+        </div>
+      </section>
+
+      <section class="content-band">
+        <div class="container contact-layout">
+          <section class="contact-form-wrap" aria-labelledby="contact-form-title">
+            <div class="section-heading section-heading--left">
+              <p class="eyebrow">Enquiry form</p>
+              <h2 id="contact-form-title">Send us a message</h2>
+            </div>
+            <form class="contact-form" data-contact-form novalidate>
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="first-name">First Name</label>
+                  <input id="first-name" name="firstName" type="text" required autocomplete="given-name">
+                </div>
+                <div class="field-group">
+                  <label for="last-name">Last Name</label>
+                  <input id="last-name" name="lastName" type="text" required autocomplete="family-name">
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="email-address">Email address</label>
+                <input id="email-address" name="email" type="email" required autocomplete="email">
+              </div>
+              <div class="field-group">
+                <label for="message-subject">Message subject</label>
+                <input id="message-subject" name="subject" type="text" required>
+              </div>
+              <div class="field-group">
+                <label for="message-body">Message body</label>
+                <textarea id="message-body" name="message" rows="6" required></textarea>
+              </div>
+              <button class="button-primary" type="submit">Submit</button>
+              <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+            </form>
+          </section>
+
+          <section class="branches-wrap" aria-labelledby="branches-title">
+            <div class="section-heading section-heading--left">
+              <p class="eyebrow">Branches</p>
+              <h2 id="branches-title">Visit a location</h2>
+            </div>
+            <div class="data-feedback" data-branches-status>Loading branch details...</div>
+            <div class="branch-list" data-branch-list></div>
+            <noscript>
+              <p class="data-feedback data-feedback--error">JavaScript is required to display the XML-driven branch list.</p>
+            </noscript>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span data-current-year></span> Bryan's Caf&eacute;</p>
+        <a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

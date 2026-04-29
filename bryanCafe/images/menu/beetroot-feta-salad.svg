@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Beetroot and feta salad</title>
+  <desc id="desc">A plated beetroot and feta salad.</desc>
+  <rect width="800" height="600" fill="#f7efe4"/>
+  <ellipse cx="400" cy="320" rx="250" ry="170" fill="#fffaf4"/>
+  <ellipse cx="400" cy="320" rx="220" ry="140" fill="#dbe4d5"/>
+  <circle cx="320" cy="280" r="50" fill="#8d3254"/>
+  <circle cx="460" cy="275" r="48" fill="#8d3254"/>
+  <circle cx="390" cy="365" r="54" fill="#8d3254"/>
+  <circle cx="300" cy="360" r="40" fill="#9a4464"/>
+  <circle cx="500" cy="360" r="40" fill="#9a4464"/>
+  <rect x="255" y="247" width="30" height="22" rx="4" fill="#fffaf4"/>
+  <rect x="507" y="257" width="30" height="22" rx="4" fill="#fffaf4"/>
+  <rect x="432" y="341" width="30" height="22" rx="4" fill="#fffaf4"/>
+  <path d="M222 330c33-35 61-52 84-52M475 244c23 20 42 43 57 69M310 410c38-16 81-16 128 0" fill="none" stroke="#708066" stroke-linecap="round" stroke-width="18"/>
+</svg>

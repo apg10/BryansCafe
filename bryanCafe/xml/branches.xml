@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE branches SYSTEM "branches.dtd">
+<branches>
+  <branch id="surry_hills">
+    <name>Surry Hills Branch</name>
+    <address>76 Devonshire St, Surry Hills NSW</address>
+    <phone>02 9211 1234</phone>
+    <hours>Mon - Fri: 6:00 to 14:30, Sat-Sun: 7:00 to 15:00</hours>
+    <map_link>https://www.google.com/maps/search/?api=1&amp;query=76+Devonshire+St,+Surry+Hills+NSW</map_link>
+  </branch>
+  <branch id="haymarket_sydney">
+    <name>Haymarket Branch</name>
+    <address>451 Pitt St, Haymarket Sydney, NSW</address>
+    <phone>02 9262 5678</phone>
+    <hours>Mon - Fri: 6:00 to 16:00, Sat-Sun: 7:00 to 15:00</hours>
+    <map_link>https://www.google.com/maps/search/?api=1&amp;query=451+Pitt+St,+Haymarket+Sydney,+NSW</map_link>
+  </branch>
+  <branch id="circular_quay">
+    <name>Circular Quay Branch</name>
+    <address>31 Alfred Street, Circular Quay, NSW</address>
+    <phone>02 8971 9101</phone>
+    <hours>Mon - Fri: 6:00 to 16:00, Sat-Sun: 7:00 to 15:00</hours>
+    <map_link>https://www.google.com/maps/search/?api=1&amp;query=31+Alfred+Street,+Circular+Quay,+NSW</map_link>
+  </branch>
+</branches>

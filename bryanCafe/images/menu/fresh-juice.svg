@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Fresh juice</title>
+  <desc id="desc">A glass of fresh juice with fruit slices.</desc>
+  <rect width="800" height="600" fill="#f7efe4"/>
+  <ellipse cx="400" cy="365" rx="250" ry="150" fill="#fffaf4"/>
+  <path d="M305 220h190l-22 271c-4 34-33 59-67 59h-12c-34 0-63-25-67-59l-22-271Z" fill="#f2a348"/>
+  <path d="M322 247h156" fill="none" stroke="#fff1d7" stroke-linecap="round" stroke-width="18"/>
+  <circle cx="564" cy="307" r="62" fill="#f2a348"/>
+  <circle cx="564" cy="307" r="38" fill="#ffd59e"/>
+  <circle cx="237" cy="380" r="42" fill="#8d3254"/>
+  <circle cx="237" cy="380" r="24" fill="#b95472"/>
+  <path d="M520 208c-22 42-33 83-33 122" fill="none" stroke="#708066" stroke-linecap="round" stroke-width="12"/>
+</svg>

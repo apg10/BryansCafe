@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Soda</title>
+  <desc id="desc">A glass of chilled soda with ice and citrus.</desc>
+  <rect width="800" height="600" fill="#eef4f8"/>
+  <ellipse cx="400" cy="365" rx="250" ry="150" fill="#fffaf4"/>
+  <path d="M312 206h176l-32 289c-4 30-30 53-61 53h-2c-31 0-57-23-61-53l-20-189-12-100Z" fill="#d6ecf9"/>
+  <circle cx="441" cy="176" r="42" fill="#f0ce5b"/>
+  <circle cx="441" cy="176" r="27" fill="#fff4bd"/>
+  <path d="M352 166c20 17 42 37 64 62" fill="none" stroke="#bb7f45" stroke-linecap="round" stroke-width="14"/>
+  <circle cx="358" cy="287" r="14" fill="#fffaf4" opacity="0.8"/>
+  <circle cx="439" cy="325" r="16" fill="#fffaf4" opacity="0.8"/>
+  <circle cx="396" cy="385" r="12" fill="#fffaf4" opacity="0.8"/>
+  <circle cx="476" cy="428" r="14" fill="#fffaf4" opacity="0.8"/>
+</svg>

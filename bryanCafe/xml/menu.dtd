@@ -1,0 +1,12 @@
+<!ELEMENT menu (section+)>
+<!ELEMENT section (title, subtitle?, item+)>
+<!ATTLIST section id ID #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT subtitle (#PCDATA)>
+<!ELEMENT item (name, description, price, image, alt)>
+<!ATTLIST item id ID #REQUIRED>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ELEMENT image (#PCDATA)>
+<!ELEMENT alt (#PCDATA)>

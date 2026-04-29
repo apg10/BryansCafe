@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">History illustration</title>
+  <desc id="desc">A storefront with a timeline, coffee cups, and menu notes representing the cafe history.</desc>
+  <rect width="1200" height="900" fill="#eadcc8"/>
+  <rect y="700" width="1200" height="200" fill="#2c211c"/>
+  <rect x="150" y="180" width="900" height="470" rx="32" fill="#fffaf4"/>
+  <rect x="210" y="240" width="330" height="360" rx="20" fill="#bb7f45"/>
+  <rect x="602" y="240" width="388" height="360" rx="20" fill="#f6eee3"/>
+  <rect x="235" y="268" width="280" height="85" rx="14" fill="#fff4e8"/>
+  <rect x="235" y="378" width="280" height="195" rx="14" fill="#3c2d25"/>
+  <circle cx="796" cy="350" r="82" fill="#fff4e8"/>
+  <circle cx="796" cy="350" r="56" fill="#dbc2a1"/>
+  <path d="M686 490h220" stroke="#708066" stroke-linecap="round" stroke-width="16"/>
+  <path d="M716 550h160" stroke="#708066" stroke-linecap="round" stroke-width="16"/>
+  <circle cx="684" cy="490" r="18" fill="#bb7f45"/>
+  <circle cx="908" cy="490" r="18" fill="#bb7f45"/>
+  <circle cx="796" cy="550" r="18" fill="#bb7f45"/>
+  <circle cx="276" cy="778" r="78" fill="#f6eee3"/>
+  <path d="M228 748c7-17 20-27 32-27s25 10 31 27" fill="none" stroke="#2c211c" stroke-linecap="round" stroke-width="11"/>
+  <path d="M225 762h74c16 0 29 13 29 29v9c0 16-13 29-29 29h-47c-16 0-29-13-29-29v-38Z" fill="#2c211c"/>
+  <path d="M327 773h16c15 0 27 12 27 27 0 15-12 27-27 27h-16" fill="none" stroke="#2c211c" stroke-linecap="round" stroke-width="10"/>
+  <rect x="800" y="715" width="250" height="102" rx="18" fill="#bb7f45"/>
+  <rect x="835" y="744" width="180" height="17" rx="9" fill="#fff4e8"/>
+  <rect x="835" y="776" width="128" height="17" rx="9" fill="#fff4e8"/>
+</svg>

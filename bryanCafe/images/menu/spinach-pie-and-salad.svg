@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Spinach pie and salad</title>
+  <desc id="desc">A slice of spinach pie with a fresh salad.</desc>
+  <rect width="800" height="600" fill="#f7efe4"/>
+  <ellipse cx="400" cy="332" rx="250" ry="168" fill="#fffaf4"/>
+  <path d="M286 256c110-38 210 22 245 128-110 39-210-22-245-128Z" fill="#d7a06b"/>
+  <path d="M319 279c77-22 148 16 176 88-76 23-147-15-176-88Z" fill="#708066"/>
+  <circle cx="530" cy="365" r="72" fill="#dbe4d5"/>
+  <circle cx="488" cy="334" r="24" fill="#708066"/>
+  <circle cx="566" cy="326" r="24" fill="#708066"/>
+  <circle cx="548" cy="394" r="24" fill="#708066"/>
+  <circle cx="487" cy="392" r="24" fill="#8d3254"/>
+  <path d="M243 410c62-13 121-8 177 16" fill="none" stroke="#bb7f45" stroke-linecap="round" stroke-width="18"/>
+</svg>

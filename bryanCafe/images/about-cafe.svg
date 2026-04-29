@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">About cafe illustration</title>
+  <desc id="desc">A warm cafe counter with pastries, a menu board, and coffee cups.</desc>
+  <rect width="1200" height="900" fill="#f6eee3"/>
+  <rect y="620" width="1200" height="280" fill="#dbc2a1"/>
+  <rect x="110" y="140" width="980" height="430" rx="28" fill="#fffaf4"/>
+  <rect x="165" y="195" width="375" height="285" rx="18" fill="#2f231d"/>
+  <rect x="610" y="195" width="425" height="285" rx="18" fill="#708066"/>
+  <rect x="180" y="510" width="840" height="130" rx="22" fill="#bb7f45"/>
+  <ellipse cx="322" cy="566" rx="110" ry="36" fill="#fff4e8"/>
+  <ellipse cx="480" cy="566" rx="110" ry="36" fill="#fff4e8"/>
+  <ellipse cx="648" cy="566" rx="110" ry="36" fill="#fff4e8"/>
+  <path d="M250 547c38-48 85-58 143-9-18 31-37 53-54 62-37 18-73-11-89-53Z" fill="#d49a5d"/>
+  <circle cx="474" cy="555" r="56" fill="#fffaf4"/>
+  <circle cx="474" cy="555" r="38" fill="#6c4b37"/>
+  <path d="M628 536h42c24 0 43 19 43 43v18c0 22-19 40-43 40h-27c-23 0-42-18-42-40v-61Z" fill="#fffaf4"/>
+  <path d="M712 556h22c17 0 30 13 30 30 0 16-13 29-30 29h-22" fill="none" stroke="#fffaf4" stroke-linecap="round" stroke-width="12"/>
+  <path d="M650 512c6-18 21-29 36-29M691 512c6-18 20-29 35-29" fill="none" stroke="#fffaf4" stroke-linecap="round" stroke-width="10"/>
+  <circle cx="860" cy="565" r="73" fill="#fff4e8"/>
+  <circle cx="830" cy="545" r="18" fill="#8b3152"/>
+  <circle cx="866" cy="589" r="22" fill="#8b3152"/>
+  <circle cx="904" cy="547" r="18" fill="#8b3152"/>
+  <rect x="808" y="518" width="26" height="18" rx="4" fill="#fffaf4"/>
+  <rect x="896" y="571" width="26" height="18" rx="4" fill="#fffaf4"/>
+  <path d="M1036 210c0 18-11 32-28 40-29 15-67-3-91-43 32-15 60-13 84 5 23 16 35 34 35 52Z" fill="#e7c58d"/>
+</svg>

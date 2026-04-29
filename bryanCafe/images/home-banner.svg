@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Bryan's Cafe banner</title>
+  <desc id="desc">An illustrated cafe storefront with tables, warm lighting, and coffee details.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5d463c"/>
+      <stop offset="100%" stop-color="#241b17"/>
+    </linearGradient>
+    <linearGradient id="windowGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8e1b8"/>
+      <stop offset="100%" stop-color="#eab974"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect y="690" width="1600" height="210" fill="#2f231d"/>
+  <rect x="170" y="180" width="1260" height="520" rx="24" fill="#dbc2a1"/>
+  <rect x="210" y="220" width="1180" height="320" rx="16" fill="#3b2c24"/>
+  <rect x="250" y="255" width="520" height="245" rx="12" fill="url(#windowGlow)"/>
+  <rect x="830" y="255" width="520" height="245" rx="12" fill="url(#windowGlow)"/>
+  <rect x="500" y="220" width="32" height="320" fill="#dbc2a1"/>
+  <rect x="1068" y="220" width="32" height="320" fill="#dbc2a1"/>
+  <rect x="170" y="140" width="1260" height="95" rx="16" fill="#bb7f45"/>
+  <path d="M170 204h1260l-84 118H254L170 204Z" fill="#fff4e8"/>
+  <path d="M320 204v118M470 204v118M620 204v118M770 204v118M920 204v118M1070 204v118M1220 204v118" stroke="#bb7f45" stroke-width="12"/>
+  <rect x="615" y="560" width="370" height="140" rx="18" fill="#f6eee3"/>
+  <rect x="648" y="590" width="306" height="88" rx="14" fill="#fffaf4"/>
+  <circle cx="395" cy="776" r="78" fill="#f6eee3"/>
+  <circle cx="1204" cy="776" r="78" fill="#f6eee3"/>
+  <circle cx="395" cy="776" r="54" fill="#dbc2a1"/>
+  <circle cx="1204" cy="776" r="54" fill="#dbc2a1"/>
+  <rect x="336" y="660" width="118" height="24" rx="12" fill="#f6eee3"/>
+  <rect x="1145" y="660" width="118" height="24" rx="12" fill="#f6eee3"/>
+  <circle cx="748" cy="637" r="22" fill="#bb7f45"/>
+  <rect x="772" y="620" width="86" height="34" rx="17" fill="#fff4e8"/>
+  <path d="M698 578c20-34 57-48 101-48 52 0 87 17 103 48" fill="none" stroke="#2f231d" stroke-linecap="round" stroke-width="18"/>
+</svg>

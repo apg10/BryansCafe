@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Regular coffee or hot chocolate</title>
+  <desc id="desc">A regular cup for coffee or hot chocolate.</desc>
+  <rect width="800" height="600" fill="#f5ebdf"/>
+  <ellipse cx="400" cy="360" rx="250" ry="150" fill="#fffaf4"/>
+  <path d="M290 220c8-34 31-54 57-54s49 20 58 54" fill="none" stroke="#9f6533" stroke-linecap="round" stroke-width="18"/>
+  <path d="M404 220c8-34 31-54 58-54 25 0 48 20 56 54" fill="none" stroke="#9f6533" stroke-linecap="round" stroke-width="18"/>
+  <path d="M248 255h225c42 0 76 34 76 76v33c0 42-34 76-76 76H324c-42 0-76-34-76-76v-109Z" fill="#fffaf4"/>
+  <path d="M549 307h53c38 0 69 31 69 69 0 37-31 68-69 68h-53" fill="none" stroke="#fffaf4" stroke-linecap="round" stroke-width="20"/>
+  <path d="M276 454h246" fill="none" stroke="#9f6533" stroke-linecap="round" stroke-width="20"/>
+</svg>

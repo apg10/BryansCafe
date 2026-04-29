@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE menu SYSTEM "menu.dtd">
+<menu>
+  <section id="meals">
+    <title>Meals</title>
+    <item id="beetroot_feta_salad">
+      <name>Beetroot and feta salad</name>
+      <description>Suitable for vegetarians, made with fresh beetroot.</description>
+      <price>$15.00</price>
+      <image>images/menu/beetroot-feta-salad.svg</image>
+      <alt>Illustration of a beetroot and feta salad with greens and dressing.</alt>
+    </item>
+    <item id="sourdough_rye_sandwich">
+      <name>Sourdough Rye Sandwich</name>
+      <description>Cheese and salad sandwich made with organic, sourdough rye bread.</description>
+      <price>$18.00</price>
+      <image>images/menu/sourdough-rye-sandwich.svg</image>
+      <alt>Illustration of a sourdough rye sandwich with salad leaves and sliced vegetables.</alt>
+    </item>
+    <item id="spinach_pie_salad">
+      <name>Spinach Pie and Salad</name>
+      <description>Tasty pie with salad.</description>
+      <price>$20.00</price>
+      <image>images/menu/spinach-pie-and-salad.svg</image>
+      <alt>Illustration of a spinach pie served with a fresh side salad.</alt>
+    </item>
+    <item id="feta_pancakes_salad">
+      <name>Feta pancakes with salad</name>
+      <description>Tasty pancake filled with feta and salad.</description>
+      <price>$19.50</price>
+      <image>images/menu/feta-pancakes-with-salad.svg</image>
+      <alt>Illustration of feta-filled pancakes plated with mixed salad.</alt>
+    </item>
+  </section>
+
+  <section id="coffee_hot_chocolates">
+    <title>Coffee and hot chocolates</title>
+    <subtitle>For coffee, please inform the staff of the coffee type.</subtitle>
+    <item id="small_coffee">
+      <name>Small</name>
+      <description>Small serve for coffee or hot chocolate.</description>
+      <price>$3.50</price>
+      <image>images/menu/small-coffee-hot-chocolate.svg</image>
+      <alt>Illustration of a small coffee or hot chocolate cup.</alt>
+    </item>
+    <item id="regular_coffee">
+      <name>Regular</name>
+      <description>Regular serve for coffee or hot chocolate.</description>
+      <price>$4.00</price>
+      <image>images/menu/regular-coffee-hot-chocolate.svg</image>
+      <alt>Illustration of a regular coffee or hot chocolate cup.</alt>
+    </item>
+    <item id="large_coffee">
+      <name>Large</name>
+      <description>Large serve for coffee or hot chocolate.</description>
+      <price>$4.50</price>
+      <image>images/menu/large-coffee-hot-chocolate.svg</image>
+      <alt>Illustration of a large coffee or hot chocolate cup.</alt>
+    </item>
+  </section>
+
+  <section id="other_beverages">
+    <title>Other beverages</title>
+    <item id="soda">
+      <name>Soda</name>
+      <description>Classic chilled soft drink served over ice.</description>
+      <price>$3.00</price>
+      <image>images/menu/soda.svg</image>
+      <alt>Illustration of a sparkling soda with ice and citrus.</alt>
+    </item>
+    <item id="fresh_juice">
+      <name>Fresh juice</name>
+      <description>Freshly poured juice with a bright fruit finish.</description>
+      <price>$6.00</price>
+      <image>images/menu/fresh-juice.svg</image>
+      <alt>Illustration of a glass of fresh juice with sliced fruit.</alt>
+    </item>
+    <item id="bottled_water">
+      <name>Bottled water</name>
+      <description>Cold bottled water for a clean, refreshing option.</description>
+      <price>$2.00</price>
+      <image>images/menu/bottled-water.svg</image>
+      <alt>Illustration of a chilled bottle of water.</alt>
+    </item>
+  </section>
+</menu>

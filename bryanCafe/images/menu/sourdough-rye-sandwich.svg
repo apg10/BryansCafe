@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Sourdough rye sandwich</title>
+  <desc id="desc">A sourdough rye sandwich with salad.</desc>
+  <rect width="800" height="600" fill="#f5ebdf"/>
+  <ellipse cx="400" cy="340" rx="245" ry="165" fill="#fffaf4"/>
+  <path d="M220 360 380 215c17-15 43-14 58 3l87 95c16 18 15 46-3 62L366 522 220 360Z" fill="#b88757"/>
+  <path d="M342 512 486 336c16-19 44-22 63-8l98 75c20 15 24 44 9 64L520 602 342 512Z" fill="#c79662"/>
+  <path d="M310 370c40-48 88-90 146-127" fill="none" stroke="#708066" stroke-linecap="round" stroke-width="22"/>
+  <path d="M355 432c58-15 111-14 157 4" fill="none" stroke="#d04d55" stroke-linecap="round" stroke-width="18"/>
+  <path d="M200 345c37 13 67 34 91 63M561 312c20 33 34 69 42 108" fill="none" stroke="#dbe4d5" stroke-linecap="round" stroke-width="18"/>
+</svg>

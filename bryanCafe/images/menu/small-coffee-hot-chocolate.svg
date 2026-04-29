@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Small coffee or hot chocolate</title>
+  <desc id="desc">A small cup for coffee or hot chocolate.</desc>
+  <rect width="800" height="600" fill="#f7efe4"/>
+  <ellipse cx="400" cy="355" rx="250" ry="150" fill="#fffaf4"/>
+  <path d="M280 250c10-29 31-45 52-45s42 16 52 45" fill="none" stroke="#bb7f45" stroke-linecap="round" stroke-width="16"/>
+  <path d="M285 272h158c33 0 60 27 60 60v24c0 33-27 60-60 60H340c-33 0-60-27-60-60v-84Z" fill="#fffaf4"/>
+  <path d="M503 310h42c32 0 58 26 58 58 0 31-26 57-58 57h-42" fill="none" stroke="#fffaf4" stroke-linecap="round" stroke-width="18"/>
+  <path d="M299 428h196" fill="none" stroke="#bb7f45" stroke-linecap="round" stroke-width="18"/>
+</svg>

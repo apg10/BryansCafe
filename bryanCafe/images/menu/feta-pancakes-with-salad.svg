@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Feta pancakes with salad</title>
+  <desc id="desc">Feta pancakes plated with salad.</desc>
+  <rect width="800" height="600" fill="#f5ebdf"/>
+  <ellipse cx="400" cy="328" rx="250" ry="165" fill="#fffaf4"/>
+  <ellipse cx="332" cy="315" rx="118" ry="58" fill="#e7c58d" transform="rotate(-12 332 315)"/>
+  <ellipse cx="436" cy="345" rx="118" ry="58" fill="#e7c58d" transform="rotate(14 436 345)"/>
+  <path d="M255 314c40-22 72-24 105-5M364 346c40-20 74-20 106 0" fill="none" stroke="#fffaf4" stroke-linecap="round" stroke-width="14"/>
+  <circle cx="548" cy="300" r="54" fill="#dbe4d5"/>
+  <circle cx="598" cy="340" r="54" fill="#dbe4d5"/>
+  <circle cx="552" cy="372" r="24" fill="#8d3254"/>
+  <circle cx="610" cy="278" r="24" fill="#8d3254"/>
+  <rect x="332" y="288" width="28" height="20" rx="4" fill="#fffaf4"/>
+  <rect x="414" y="356" width="28" height="20" rx="4" fill="#fffaf4"/>
+</svg>
